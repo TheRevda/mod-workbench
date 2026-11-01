@@ -1,0 +1,10 @@
+{
+  "id": "marsh_creatures",
+  "version": "1.0.0",
+  "creatures": [
+    {"id": "reed_runner", "name": "Reed Runner", "health": 320, "stamina": 100, "speed": 900,
+     "abilities": [{"id": "quick_bite", "damage": 28, "cooldown": 0.8, "cost": 10}]},
+    {"id": "marsh_guard", "name": "Marsh Guard", "health": 650, "stamina": 120, "speed": 520,
+     "abilities": [{"id": "heavy_bite", "damage": 72, "cooldown": 2.2, "cost": 24}]}
+  ]
+}
